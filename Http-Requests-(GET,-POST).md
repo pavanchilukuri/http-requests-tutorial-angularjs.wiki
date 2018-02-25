@@ -1,4 +1,4 @@
-# Http Requests Tutorial in AngularJS and Angular 5
+# GET and POST Code differentiation in AngularJS and Angular 5
 
 ## Angular JS
 
