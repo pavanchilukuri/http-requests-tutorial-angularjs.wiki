@@ -1,4 +1,4 @@
-# GET and POST Code differentiation in AngularJS and Angular 5
+# Comparing GET and POST methods of HTTP in AngularJS and Angular 5
 
 ## Angular JS
 
