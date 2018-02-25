@@ -65,7 +65,7 @@ In **http.service.ts**:
     
     }
 
-In our Component: 
+In our Component, inject the above created service in the constructor in order to use our service's methods.  
 
     export class HttpRequestsComponent implements OnInit {
     
